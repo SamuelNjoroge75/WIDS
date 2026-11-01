@@ -1,0 +1,13 @@
+# Dataset files: large, and not ours to redistribute. Request AWID3 from its authors.
+deauth_chunks/
+*.csv
+*.zip
+*.pcap
+*.pcapng
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Local copies of private download links
+*token*

@@ -1,0 +1,52 @@
+{
+  "dropped_features": [
+    "deauth_count",
+    "deauth_ratio"
+  ],
+  "source": "AWID3: deauth_chunks\\Deauth_18.csv, deauth_chunks\\Deauth_19.csv, deauth_chunks\\Deauth_20.csv, deauth_chunks\\Deauth_21.csv, deauth_chunks\\Deauth_22.csv, deauth_chunks\\Deauth_23.csv, deauth_chunks\\Deauth_24.csv, deauth_chunks\\Deauth_25.csv, deauth_chunks\\Deauth_26.csv, deauth_chunks\\Deauth_27.csv, deauth_chunks\\Deauth_28.csv, deauth_chunks\\Deauth_29.csv, deauth_chunks\\Deauth_30.csv, deauth_chunks\\Deauth_31.csv, deauth_chunks\\Deauth_32.csv",
+  "rows": 3876,
+  "normal": 3473,
+  "attack": 403,
+  "test_rows": 899,
+  "test_attacks": 92,
+  "results": {
+    "Always say 'normal'": {
+      "accuracy": 0.8976640711902113,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "Simple rule (deauth >= 10/s)": {
+      "accuracy": 0.9922135706340378,
+      "precision": 1.0,
+      "recall": 0.9239130434782609,
+      "f1": 0.96045197740113
+    },
+    "Random Forest": {
+      "accuracy": 0.9922135706340378,
+      "precision": 0.967032967032967,
+      "recall": 0.9565217391304348,
+      "f1": 0.9617486338797814
+    }
+  },
+  "confusion_matrix": [
+    [
+      804,
+      3
+    ],
+    [
+      4,
+      88
+    ]
+  ],
+  "cv_accuracy": 0.9919754428311615,
+  "cv_f1": 0.9543286853347714,
+  "feature_importance": {
+    "signal_std": 0.358,
+    "avg_signal": 0.237,
+    "total_frames": 0.183,
+    "data_count": 0.125,
+    "beacon_count": 0.073,
+    "unique_targets": 0.024
+  }
+}
