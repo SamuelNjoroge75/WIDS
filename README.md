@@ -156,11 +156,3 @@ Add `--max-rows 500000` to steps 3 to 5 if your computer is slow or runs out of 
   alert). Lines starting `[WIPS]` say `BLOCKED` or `NOT blocking`. It finishes with
   `Done. Blocked N MAC(s)`.
 
-## 7. Data and credit
-
-Data: AWID3. Chatzoglou, Kambourakis and Kolias, "Empirical Evaluation of Attacks Against IEEE 802.11
-Enterprise Networks: The AWID3 Dataset," IEEE Access, vol. 9, pp. 34188-34205, 2021.
-=======
-# WIDS
-This is a wireless Intrusion Detection System made with help of Claude AI
->>>>>>> 98dbfe08ecc67a5793c523603327d3fd3b016746
